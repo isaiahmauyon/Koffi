@@ -1,0 +1,22 @@
+:root {
+  /* Brand Colors */
+  --koffi-green: #09543d;
+  --koffi-pink: #ffa9e9;
+  --koffi-coffee: #461e10;
+  --koffi-cream: #fffdf7;
+
+  /* Text Colors */
+  --koffi-text-white: #ffffff;
+  --koffi-text-dark: #461e10;
+  --koffi-text-olive: #332601;
+  --koffi-text-muted-light: rgba(255, 255, 255, 0.8);
+  --koffi-text-muted-dark: rgba(38, 38, 38, 0.72);
+
+  /* Element Backgrounds & Details */
+  --koffi-bg-white: #ffffff;
+  --koffi-divider: #ededed;
+
+  /* Shadows */
+  --koffi-shadow-pink: #461e10;
+  --koffi-shadow-green: #012218;
+}

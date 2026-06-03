@@ -1,0 +1,93 @@
+/* Page Container */
+.koffi-page {
+  background-color: var(--koffi-white);
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+/* BODY CONTAINER */
+.body-container {
+  background-color: var(--koffi-cream);
+  border-radius: 12px;
+  padding: 100px 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dotted vertical guidelines */
+.body-guide-left,
+.body-guide-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  border-left: 1px dashed rgba(70, 30, 16, 0.12);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.body-guide-left {
+  left: 45px;
+}
+
+.body-guide-right {
+  right: 45px;
+}
+
+/* CARDS CONTAINER */
+.cards-container {
+  width: 100%;
+  max-width: 1185px;
+  z-index: 2;
+}
+
+.cards-list {
+  position: relative;
+  height: 600px;
+  width: 100%;
+}
+
+/* RESPONSIVE LAYOUT OVERRIDES */
+@media (max-width: 1023px) {
+  .body-container {
+    padding: 60px 30px;
+    gap: 50px;
+  }
+
+  .body-guide-left {
+    left: 30px;
+  }
+
+  .body-guide-right {
+    right: 30px;
+  }
+
+  .cards-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .body-guide-left,
+  .body-guide-right {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .body-container {
+    padding: 50px 15px;
+  }
+}

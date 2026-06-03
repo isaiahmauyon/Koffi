@@ -1,0 +1,67 @@
+.body-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.body-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(70, 30, 16, 0.12);
+  padding-bottom: 12px;
+}
+
+.body-badge-slashes {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color: var(--koffi-text-dark);
+  opacity: 0.4;
+}
+
+.body-badge-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.body-badge-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  color: var(--koffi-text-dark);
+  letter-spacing: 0.8px;
+}
+
+.body-heading {
+  font-family: 'Nimbu Demo', sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 1.15;
+  color: var(--koffi-text-dark);
+  letter-spacing: -0.5px;
+}
+
+.body-highlight {
+  background-color: var(--koffi-pink);
+  padding: 0 8px;
+  display: inline-block;
+  transform: skewX(-3deg);
+}
+
+.body-desc {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: var(--koffi-text-muted-dark);
+  max-width: 420px;
+}
+
+@media (max-width: 600px) {
+  .body-heading {
+    font-size: 32px;
+  }
+}
